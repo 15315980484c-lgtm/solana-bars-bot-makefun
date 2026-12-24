@@ -1,5 +1,15 @@
 # solana-bars-bot-makefun
 
+![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)
+![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/15315980484c-lgtm/solana-bars-bot-makefun/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/15315980484c-lgtm/solana-bars-bot-makefun/reward.svg)
+![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)
+![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/15315980484c-lgtm/solana-bars-bot-makefun/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/15315980484c-lgtm/solana-bars-bot-makefun/reward.svg)
+![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)
+![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/15315980484c-lgtm/solana-bars-bot-makefun/rank.svg)
+![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/15315980484c-lgtm/solana-bars-bot-makefun/reward.svg)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-u--bryanphan--solana--1h--bar--paper--8d67937f-blue)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
 [![template](https://img.shields.io/badge/template-solana--bars--1h-green)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
 [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
